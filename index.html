@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jasa Coating Inventory Hub</title>
+  <title>Jasa Coating</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -13,21 +13,23 @@
         <span class="brand-mark">JC</span>
         <span>
           <strong>Jasa Coating</strong>
-          <small id="brand-subtitle">Inventory Hub</small>
+          <small id="brand-subtitle">Cookware & Grill Restoration</small>
         </span>
       </a>
+
       <nav class="topnav">
-        <a href="#features" id="nav-features">Features</a>
-        <a href="#dashboard" id="nav-dashboard">Dashboard</a>
-        <a href="#inventory" id="nav-inventory">Inventory</a>
-        <a href="#marketing" id="nav-marketing">Marketing</a>
+        <a href="#services" id="nav-services">Services</a>
+        <a href="#pricing" id="nav-pricing">Pricing</a>
+        <a href="#process" id="nav-process">Process</a>
+        <a href="#contact" id="nav-contact">Contact</a>
       </nav>
+
       <div class="topbar-actions">
         <div class="lang-switch" aria-label="Language switcher">
           <button id="lang-en" type="button" class="lang-button is-active">EN</button>
           <button id="lang-id" type="button" class="lang-button">ID</button>
         </div>
-        <a href="#inventory" class="button primary" id="top-cta">Start Managing</a>
+        <a href="#contact" class="button primary" id="top-cta">Get Quote</a>
       </div>
     </div>
   </header>
@@ -37,300 +39,228 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="eyebrow">PT. Inomec Jaya • Tangerang - Banten</p>
-          <h1 id="hero-title">Inventory software built around your coating business.</h1>
+          <h1 id="hero-title">Bring your cookware back with a clean, food-safe finish.</h1>
           <p class="hero-text" id="hero-text">
-            Track grill recoating jobs, cookware service prices, stock availability, and promo-ready
-            sales content from one clean workspace inspired by modern inventory software layouts.
+            Jasa Coating restores pans, grills, and stainless surfaces for households,
+            restaurants, and resellers with practical pricing and a polished result.
           </p>
           <div class="hero-actions">
-            <a href="#inventory" class="button primary" id="hero-cta-primary">Open Workspace</a>
-            <a href="#marketing" class="button secondary" id="hero-cta-secondary">Use Promo Content</a>
+            <a href="#contact" class="button primary" id="hero-cta-primary">Ask on WhatsApp</a>
+            <a href="#pricing" class="button secondary" id="hero-cta-secondary">See Pricing</a>
           </div>
+
           <div class="hero-metrics">
-            <div>
+            <article>
+              <strong>Food Grade</strong>
+              <span id="hero-metric-1">Available on selected items</span>
+            </article>
+            <article>
               <strong>20+</strong>
-              <span id="hero-metric-1">Grill coating items</span>
-            </div>
-            <div>
-              <strong>18+</strong>
-              <span id="hero-metric-2">Cookware price rules</span>
-            </div>
-            <div>
-              <strong id="hero-metric-3-strong">Local</strong>
-              <span id="hero-metric-3">Offline-friendly storage</span>
-            </div>
+              <span id="hero-metric-2">Grill coating price points</span>
+            </article>
+            <article>
+              <strong>2-3 Weeks</strong>
+              <span id="hero-metric-3">Estimated household pan turnaround</span>
+            </article>
           </div>
         </div>
 
-        <div class="hero-preview">
-          <article class="preview-card primary-preview">
-            <p class="card-label" id="preview-label">Live Snapshot</p>
-            <div class="preview-stats">
-              <div>
-                <span id="preview-total-stock-label">Total stock</span>
-                <strong id="hero-stock">0</strong>
+        <div class="hero-showcase">
+          <article class="showcase-card large">
+            <p class="card-label" id="showcase-label">What We Handle</p>
+            <div class="showcase-stack">
+              <div class="showcase-item">
+                <strong id="showcase-item-1-title">Cookware Recoating</strong>
+                <span id="showcase-item-1-text">Fry pan, sauce pan, dutch oven, wok, and double pan services.</span>
               </div>
-              <div>
-                <span id="preview-low-stock-label">Low stock</span>
-                <strong id="hero-low">0</strong>
+              <div class="showcase-item">
+                <strong id="showcase-item-2-title">Grill Recoating</strong>
+                <span id="showcase-item-2-text">Bulgogi grills, grill korea, shabu grill, and electric grill plates.</span>
               </div>
-            </div>
-            <div class="preview-bars">
-              <div class="bar-row">
-                <span id="preview-bar-1">Grill coating</span>
-                <div class="bar-track"><div class="bar-fill fill-a"></div></div>
-              </div>
-              <div class="bar-row">
-                <span id="preview-bar-2">Cookware service</span>
-                <div class="bar-track"><div class="bar-fill fill-b"></div></div>
-              </div>
-              <div class="bar-row">
-                <span id="preview-bar-3">Ready to promote</span>
-                <div class="bar-track"><div class="bar-fill fill-c"></div></div>
+              <div class="showcase-item">
+                <strong id="showcase-item-3-title">Extra Restoration</strong>
+                <span id="showcase-item-3-text">Kerak removal and stainless polishing depending on condition.</span>
               </div>
             </div>
           </article>
 
-          <article class="preview-card secondary-preview">
-            <p class="card-label" id="business-fit-label">Business Fit</p>
-            <ul class="service-list">
-              <li id="business-fit-1">Price list turned into searchable inventory</li>
-              <li id="business-fit-2">Fast stock in and stock out updates</li>
-              <li id="business-fit-3">Built-in WhatsApp and Instagram copy</li>
-              <li id="business-fit-4">Works directly from one local HTML file</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="features" class="feature-story">
-      <div class="container">
-        <div class="section-intro">
-          <p class="section-kicker" id="features-kicker">Why This Layout</p>
-          <h2 id="features-title">A more product-style experience, not just a table.</h2>
-          <p id="features-text">
-            The new design follows the feel of a modern inventory platform: clear value messaging,
-            operational visibility, and action areas that help sales and admin work happen faster.
-          </p>
-        </div>
-
-        <div class="feature-grid">
-          <article class="feature-card">
-            <p class="card-label" id="feature-1-label">Stock Control</p>
-            <h3 id="feature-1-title">Demand-aware inventory view</h3>
-            <p id="feature-1-text">See available items, low-stock warnings, and inventory value in one glance.</p>
-          </article>
-          <article class="feature-card">
-            <p class="card-label" id="feature-2-label">Service Pricing</p>
-            <h3 id="feature-2-title">Structured by product type</h3>
-            <p id="feature-2-text">Grill coating and cookware services are organized into categories you can filter quickly.</p>
-          </article>
-          <article class="feature-card">
-            <p class="card-label" id="feature-3-label">Sales Flow</p>
-            <h3 id="feature-3-title">Marketing built into the system</h3>
-            <p id="feature-3-text">Copy-ready promo text gives your admins faster responses on WhatsApp and social media.</p>
-          </article>
-          <article class="feature-card">
-            <p class="card-label" id="feature-4-label">Business Simplicity</p>
-            <h3 id="feature-4-title">No install required</h3>
-            <p id="feature-4-text">Open the app locally, keep edits in the browser, and start working immediately.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="dashboard" class="workspace">
-      <div class="container">
-        <div class="section-intro">
-          <p class="section-kicker" id="dashboard-kicker">Dashboard</p>
-          <h2 id="dashboard-title">Operational overview for daily monitoring</h2>
-        </div>
-        <div class="stats-grid">
-          <article class="stat-card accent-a">
-            <span id="stat-products-label">Total Products</span>
-            <strong id="stat-products">0</strong>
-            <small id="stat-products-note">All grill and cookware records</small>
-          </article>
-          <article class="stat-card accent-b">
-            <span id="stat-stock-label">Total Stock Units</span>
-            <strong id="stat-stock">0</strong>
-            <small id="stat-stock-note">Combined quantity on hand</small>
-          </article>
-          <article class="stat-card accent-c">
-            <span id="stat-low-label">Low Stock Items</span>
-            <strong id="stat-low">0</strong>
-            <small id="stat-low-note">Needs closer attention</small>
-          </article>
-          <article class="stat-card accent-d">
-            <span id="stat-value-label">Inventory Value</span>
-            <strong id="stat-value">Rp0</strong>
-            <small id="stat-value-note">Based on current seeded price list</small>
-          </article>
-        </div>
-
-        <div class="workspace-grid">
-          <section id="inventory" class="workspace-card inventory-card">
-            <div class="card-head">
-              <div>
-                <p class="section-kicker" id="inventory-kicker">Inventory Workspace</p>
-                <h2 id="inventory-title">Manage products, prices, and stock</h2>
-              </div>
-            </div>
-
-            <form id="product-form" class="product-form">
-              <input type="hidden" id="edit-id">
-              <input id="name" type="text" placeholder="Product name" required>
-              <input id="category" type="text" placeholder="Category" required>
-              <input id="size" type="text" placeholder="Size / diameter" required>
-              <input id="price" type="number" min="0" placeholder="Coating price" required>
-              <input id="extra" type="text" placeholder="Extra service / notes">
-              <input id="stock" type="number" min="0" placeholder="Stock" required>
-              <button type="submit" class="button primary" id="product-save-button">Save Product</button>
-            </form>
-
-            <div class="inventory-tools">
-              <input id="search-input" type="search" placeholder="Search by name, category, size">
-              <select id="category-filter">
-                <option value="all">All categories</option>
-              </select>
-              <select id="stock-filter">
-                <option value="all">All stock status</option>
-                <option value="low">Low stock</option>
-                <option value="in">In stock</option>
-                <option value="empty">Out of stock</option>
-              </select>
-            </div>
-
-            <div class="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th id="th-product">Product</th>
-                    <th id="th-category">Category</th>
-                    <th id="th-size">Size</th>
-                    <th id="th-price">Price</th>
-                    <th id="th-extra">Extra Service</th>
-                    <th id="th-stock">Stock</th>
-                    <th id="th-actions">Actions</th>
-                  </tr>
-                </thead>
-                <tbody id="inventory-body"></tbody>
-              </table>
-            </div>
-          </section>
-
-          <aside class="workspace-side">
-            <section class="workspace-card">
-              <p class="section-kicker" id="movement-kicker">Stock Movement</p>
-              <h2 id="movement-title">Quick in/out adjustment</h2>
-              <form id="movement-form" class="movement-form">
-                <select id="movement-product" required></select>
-                <select id="movement-type" required>
-                  <option value="in">Stock In</option>
-                  <option value="out">Stock Out</option>
-                </select>
-                <input id="movement-qty" type="number" min="1" value="1" required>
-                <input id="movement-note" type="text" placeholder="Note: customer order / new batch">
-                <button type="submit" class="button primary" id="movement-button">Record Movement</button>
-              </form>
-              <div id="movement-alert" class="alert" aria-live="polite"></div>
-            </section>
-
-            <section class="workspace-card">
-              <p class="section-kicker" id="activity-kicker">Recent Activity</p>
-              <h2 id="activity-title">Latest updates</h2>
-              <div id="movement-log" class="log-list"></div>
-            </section>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <section class="value-section">
-      <div class="container value-grid">
-        <div class="section-intro">
-          <p class="section-kicker" id="benefits-kicker">Business Benefits</p>
-          <h2 id="benefits-title">Made for coating services, not generic retail.</h2>
-          <p id="benefits-text">
-            Your source material is a service price list, so this version keeps the simplicity of service
-            operations while still giving you the structure of inventory software.
-          </p>
-        </div>
-        <div class="value-list">
-          <article>
-            <strong id="benefit-1-title">Clear categories</strong>
-            <p id="benefit-1-text">Separate grill coating and cookware service items without losing pricing detail.</p>
-          </article>
-          <article>
-            <strong id="benefit-2-title">Faster admin replies</strong>
-            <p id="benefit-2-text">Marketing text is inside the app, so staff can answer inquiries quickly.</p>
-          </article>
-          <article>
-            <strong id="benefit-3-title">Low-stock visibility</strong>
-            <p id="benefit-3-text">Identify popular or limited items before they affect orders.</p>
-          </article>
-          <article>
-            <strong id="benefit-4-title">Simple future growth</strong>
-            <p id="benefit-4-text">This base can be extended with customers, invoices, photos, and export features.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="marketing" class="marketing-section">
-      <div class="container">
-        <div class="section-intro">
-          <p class="section-kicker" id="marketing-kicker">Marketing Toolkit</p>
-          <h2 id="marketing-title">Promotion content your admins can use right now</h2>
-        </div>
-
-        <div class="marketing-grid">
-          <article class="marketing-card spotlight">
-            <p class="card-label" id="spotlight-label">Main Promise</p>
-            <h3 id="spotlight-title">Restore cookware and grills with a cleaner, food-grade finish.</h3>
-            <p id="spotlight-text">
-              Jasa Coating helps households, restaurants, and resellers refresh pans, grills,
-              and stainless surfaces with neat recoating work and practical turnaround.
+          <article class="showcase-card quote-card">
+            <p class="card-label" id="quote-card-label">Quick Promise</p>
+            <p id="quote-card-text">
+              Neat finishing, clear pricing, and a service flow that helps customers reuse cookware with more confidence.
             </p>
           </article>
+        </div>
+      </div>
+    </section>
 
-          <article class="marketing-card">
-            <p class="card-label" id="caption-label">Instagram Caption</p>
-            <p id="caption-copy" class="copy-block"></p>
-            <button class="button secondary" data-copy-target="caption-copy" id="caption-button">Copy Caption</button>
-          </article>
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <article>
+          <strong id="trust-1-title">Household Friendly</strong>
+          <p id="trust-1-text">Great for home pans and daily-use cookware.</p>
+        </article>
+        <article>
+          <strong id="trust-2-title">Business Ready</strong>
+          <p id="trust-2-text">Suitable for restaurants, cafes, and resellers.</p>
+        </article>
+        <article>
+          <strong id="trust-3-title">Clear Add-ons</strong>
+          <p id="trust-3-text">Extra polishing and kerak removal are quoted transparently.</p>
+        </article>
+        <article>
+          <strong id="trust-4-title">Weekday Processing</strong>
+          <p id="trust-4-text">Handled Monday to Friday by work schedule.</p>
+        </article>
+      </div>
+    </section>
 
-          <article class="marketing-card">
-            <p class="card-label" id="whatsapp-label">WhatsApp Promo</p>
-            <p id="whatsapp-copy" class="copy-block"></p>
-            <button class="button secondary" data-copy-target="whatsapp-copy" id="whatsapp-button">Copy WhatsApp Text</button>
-          </article>
-
-          <article class="marketing-card">
-            <p class="card-label" id="sales-points-label">Sales Points</p>
-            <ul class="pitch-list" id="sales-points"></ul>
-          </article>
+    <section id="services" class="section-block">
+      <div class="container">
+        <div class="section-intro">
+          <p class="section-kicker" id="services-kicker">Services</p>
+          <h2 id="services-title">Everything centered on cookware and grill recovery.</h2>
+          <p id="services-text">
+            Built around the real price list from Jasa Coating, this site presents your main services in a simple, customer-friendly way.
+          </p>
         </div>
 
-        <div class="price-columns">
-          <article class="marketing-card">
-            <p class="card-label" id="grill-pricing-label">Grill Coating Highlights</p>
-            <div id="grill-pricing" class="price-list"></div>
+        <div class="service-grid">
+          <article class="service-card">
+            <p class="card-label" id="service-1-label">Cookware</p>
+            <h3 id="service-1-title">Recoating for pans and pots</h3>
+            <p id="service-1-text">Refresh the inner non-stick layer and outer finish for fry pans, sauce pans, dutch ovens, woks, and double pans.</p>
           </article>
-          <article class="marketing-card">
-            <p class="card-label" id="cookware-pricing-label">Cookware Service Pricing</p>
+          <article class="service-card">
+            <p class="card-label" id="service-2-label">Grill</p>
+            <h3 id="service-2-title">Grill plate restoration</h3>
+            <p id="service-2-text">Coating services for bulgogi grills, grill korea, grill maxim, shabu grill, and electric grill formats.</p>
+          </article>
+          <article class="service-card">
+            <p class="card-label" id="service-3-label">Stainless</p>
+            <h3 id="service-3-title">Polishing add-on service</h3>
+            <p id="service-3-text">Optional stainless polishing for selected items with pricing depending on the difficulty level.</p>
+          </article>
+          <article class="service-card">
+            <p class="card-label" id="service-4-label">Restoration</p>
+            <h3 id="service-4-title">Kerak removal support</h3>
+            <p id="service-4-text">Additional cleaning support for burnt buildup and hard residue before recoating starts.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section-block alt-bg">
+      <div class="container">
+        <div class="section-intro">
+          <p class="section-kicker" id="pricing-kicker">Pricing</p>
+          <h2 id="pricing-title">Simple pricing highlights from the current list.</h2>
+          <p id="pricing-text">
+            Customers usually ask the same first questions: what type, what size, and how much. These highlights make the answer fast.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <p class="card-label" id="pricing-card-1-label">Cookware Service</p>
             <div id="cookware-pricing" class="price-list"></div>
           </article>
+          <article class="pricing-card">
+            <p class="card-label" id="pricing-card-2-label">Grill Coating</p>
+            <div id="grill-pricing" class="price-list"></div>
+          </article>
+          <article class="pricing-card">
+            <p class="card-label" id="pricing-card-3-label">Extra Notes</p>
+            <ul class="note-list" id="pricing-notes"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section-block">
+      <div class="container process-grid">
+        <div class="section-intro">
+          <p class="section-kicker" id="process-kicker">Process</p>
+          <h2 id="process-title">A straightforward flow for inquiries and service work.</h2>
+          <p id="process-text">
+            The customer journey is simple: send details, get pricing, confirm the job, and wait for finishing.
+          </p>
         </div>
 
-        <article class="marketing-card contact-card">
-          <p class="card-label" id="contact-label">Contact</p>
-          <p id="contact-1">WhatsApp Admin 1: 0812-8282-8052 (Alam Sutera)</p>
-          <p id="contact-2">WhatsApp Admin 2: 0812-8000-275 (Muara Karang)</p>
-          <p id="contact-3">Instagram & Facebook: @jasacoating</p>
-          <p id="contact-4">Workdays: Monday to Friday. Saturday and Sunday closed.</p>
-        </article>
+        <div class="step-list">
+          <article class="step-card">
+            <span>01</span>
+            <h3 id="step-1-title">Send photo and size</h3>
+            <p id="step-1-text">Customer shares item photos, dimensions, and location through WhatsApp.</p>
+          </article>
+          <article class="step-card">
+            <span>02</span>
+            <h3 id="step-2-title">Receive price estimate</h3>
+            <p id="step-2-text">Admin checks category, diameter, height, and possible add-on work.</p>
+          </article>
+          <article class="step-card">
+            <span>03</span>
+            <h3 id="step-3-title">Process on workdays</h3>
+            <p id="step-3-text">Jobs are handled during weekdays with an estimated 2-3 week timeline for household pans.</p>
+          </article>
+          <article class="step-card">
+            <span>04</span>
+            <h3 id="step-4-title">Ready for reuse</h3>
+            <p id="step-4-text">Customers receive cookware or grill items with a refreshed and cleaner finish.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block alt-bg">
+      <div class="container">
+        <div class="section-intro narrow">
+          <p class="section-kicker" id="why-kicker">Why Jasa Coating</p>
+          <h2 id="why-title">Service details that build trust quickly.</h2>
+        </div>
+
+        <div class="benefit-grid">
+          <article class="benefit-card">
+            <strong id="benefit-1-title">Food-safe focus</strong>
+            <p id="benefit-1-text">Food grade / FDA approved coating is available for eligible cookware products.</p>
+          </article>
+          <article class="benefit-card">
+            <strong id="benefit-2-title">Clear target market</strong>
+            <p id="benefit-2-text">Suitable for home users, F&B businesses, and cookware resellers.</p>
+          </article>
+          <article class="benefit-card">
+            <strong id="benefit-3-title">Transparent extras</strong>
+            <p id="benefit-3-text">Polishing and kerak removal are listed as additional services instead of hidden fees.</p>
+          </article>
+          <article class="benefit-card">
+            <strong id="benefit-4-title">Focused scope</strong>
+            <p id="benefit-4-text">The service is specialized for suitable pan materials and selected grill items.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-block cta-block">
+      <div class="container cta-grid">
+        <div>
+          <p class="section-kicker" id="contact-kicker">Contact</p>
+          <h2 id="contact-title">Ready to ask for pricing or send item photos?</h2>
+          <p id="contact-text">
+            Reach out through WhatsApp, mention the item type and size, and Jasa Coating can help estimate the service.
+          </p>
+          <div class="hero-actions">
+            <a href="https://wa.me/6281282828052" class="button primary" target="_blank" rel="noreferrer" id="contact-cta-primary">WhatsApp Admin 1</a>
+            <a href="https://wa.me/628128000275" class="button secondary" target="_blank" rel="noreferrer" id="contact-cta-secondary">WhatsApp Admin 2</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <p class="card-label" id="contact-card-label">Contact Details</p>
+          <p id="contact-line-1">WhatsApp Admin 1: 0812-8282-8052 (Alam Sutera)</p>
+          <p id="contact-line-2">WhatsApp Admin 2: 0812-8000-275 (Muara Karang)</p>
+          <p id="contact-line-3">Instagram & Facebook: @jasacoating</p>
+          <p id="contact-line-4">Workdays: Monday to Friday. Saturday and Sunday closed.</p>
+        </div>
       </div>
     </section>
   </main>
