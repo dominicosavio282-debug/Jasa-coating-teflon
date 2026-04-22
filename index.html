@@ -13,16 +13,22 @@
         <span class="brand-mark">JC</span>
         <span>
           <strong>Jasa Coating</strong>
-          <small>Inventory Hub</small>
+          <small id="brand-subtitle">Inventory Hub</small>
         </span>
       </a>
       <nav class="topnav">
-        <a href="#features">Features</a>
-        <a href="#dashboard">Dashboard</a>
-        <a href="#inventory">Inventory</a>
-        <a href="#marketing">Marketing</a>
+        <a href="#features" id="nav-features">Features</a>
+        <a href="#dashboard" id="nav-dashboard">Dashboard</a>
+        <a href="#inventory" id="nav-inventory">Inventory</a>
+        <a href="#marketing" id="nav-marketing">Marketing</a>
       </nav>
-      <a href="#inventory" class="button primary">Start Managing</a>
+      <div class="topbar-actions">
+        <div class="lang-switch" aria-label="Language switcher">
+          <button id="lang-en" type="button" class="lang-button is-active">EN</button>
+          <button id="lang-id" type="button" class="lang-button">ID</button>
+        </div>
+        <a href="#inventory" class="button primary" id="top-cta">Start Managing</a>
+      </div>
     </div>
   </header>
 
@@ -31,67 +37,67 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="eyebrow">PT. Inomec Jaya • Tangerang - Banten</p>
-          <h1>Inventory software built around your coating business.</h1>
-          <p class="hero-text">
+          <h1 id="hero-title">Inventory software built around your coating business.</h1>
+          <p class="hero-text" id="hero-text">
             Track grill recoating jobs, cookware service prices, stock availability, and promo-ready
             sales content from one clean workspace inspired by modern inventory software layouts.
           </p>
           <div class="hero-actions">
-            <a href="#inventory" class="button primary">Open Workspace</a>
-            <a href="#marketing" class="button secondary">Use Promo Content</a>
+            <a href="#inventory" class="button primary" id="hero-cta-primary">Open Workspace</a>
+            <a href="#marketing" class="button secondary" id="hero-cta-secondary">Use Promo Content</a>
           </div>
           <div class="hero-metrics">
             <div>
               <strong>20+</strong>
-              <span>Grill coating items</span>
+              <span id="hero-metric-1">Grill coating items</span>
             </div>
             <div>
               <strong>18+</strong>
-              <span>Cookware price rules</span>
+              <span id="hero-metric-2">Cookware price rules</span>
             </div>
             <div>
-              <strong>Local</strong>
-              <span>Offline-friendly storage</span>
+              <strong id="hero-metric-3-strong">Local</strong>
+              <span id="hero-metric-3">Offline-friendly storage</span>
             </div>
           </div>
         </div>
 
         <div class="hero-preview">
           <article class="preview-card primary-preview">
-            <p class="card-label">Live Snapshot</p>
+            <p class="card-label" id="preview-label">Live Snapshot</p>
             <div class="preview-stats">
               <div>
-                <span>Total stock</span>
+                <span id="preview-total-stock-label">Total stock</span>
                 <strong id="hero-stock">0</strong>
               </div>
               <div>
-                <span>Low stock</span>
+                <span id="preview-low-stock-label">Low stock</span>
                 <strong id="hero-low">0</strong>
               </div>
             </div>
             <div class="preview-bars">
               <div class="bar-row">
-                <span>Grill coating</span>
+                <span id="preview-bar-1">Grill coating</span>
                 <div class="bar-track"><div class="bar-fill fill-a"></div></div>
               </div>
               <div class="bar-row">
-                <span>Cookware service</span>
+                <span id="preview-bar-2">Cookware service</span>
                 <div class="bar-track"><div class="bar-fill fill-b"></div></div>
               </div>
               <div class="bar-row">
-                <span>Ready to promote</span>
+                <span id="preview-bar-3">Ready to promote</span>
                 <div class="bar-track"><div class="bar-fill fill-c"></div></div>
               </div>
             </div>
           </article>
 
           <article class="preview-card secondary-preview">
-            <p class="card-label">Business Fit</p>
+            <p class="card-label" id="business-fit-label">Business Fit</p>
             <ul class="service-list">
-              <li>Price list turned into searchable inventory</li>
-              <li>Fast stock in and stock out updates</li>
-              <li>Built-in WhatsApp and Instagram copy</li>
-              <li>Works directly from one local HTML file</li>
+              <li id="business-fit-1">Price list turned into searchable inventory</li>
+              <li id="business-fit-2">Fast stock in and stock out updates</li>
+              <li id="business-fit-3">Built-in WhatsApp and Instagram copy</li>
+              <li id="business-fit-4">Works directly from one local HTML file</li>
             </ul>
           </article>
         </div>
@@ -101,9 +107,9 @@
     <section id="features" class="feature-story">
       <div class="container">
         <div class="section-intro">
-          <p class="section-kicker">Why This Layout</p>
-          <h2>A more product-style experience, not just a table.</h2>
-          <p>
+          <p class="section-kicker" id="features-kicker">Why This Layout</p>
+          <h2 id="features-title">A more product-style experience, not just a table.</h2>
+          <p id="features-text">
             The new design follows the feel of a modern inventory platform: clear value messaging,
             operational visibility, and action areas that help sales and admin work happen faster.
           </p>
@@ -111,24 +117,24 @@
 
         <div class="feature-grid">
           <article class="feature-card">
-            <p class="card-label">Stock Control</p>
-            <h3>Demand-aware inventory view</h3>
-            <p>See available items, low-stock warnings, and inventory value in one glance.</p>
+            <p class="card-label" id="feature-1-label">Stock Control</p>
+            <h3 id="feature-1-title">Demand-aware inventory view</h3>
+            <p id="feature-1-text">See available items, low-stock warnings, and inventory value in one glance.</p>
           </article>
           <article class="feature-card">
-            <p class="card-label">Service Pricing</p>
-            <h3>Structured by product type</h3>
-            <p>Grill coating and cookware services are organized into categories you can filter quickly.</p>
+            <p class="card-label" id="feature-2-label">Service Pricing</p>
+            <h3 id="feature-2-title">Structured by product type</h3>
+            <p id="feature-2-text">Grill coating and cookware services are organized into categories you can filter quickly.</p>
           </article>
           <article class="feature-card">
-            <p class="card-label">Sales Flow</p>
-            <h3>Marketing built into the system</h3>
-            <p>Copy-ready promo text gives your admins faster responses on WhatsApp and social media.</p>
+            <p class="card-label" id="feature-3-label">Sales Flow</p>
+            <h3 id="feature-3-title">Marketing built into the system</h3>
+            <p id="feature-3-text">Copy-ready promo text gives your admins faster responses on WhatsApp and social media.</p>
           </article>
           <article class="feature-card">
-            <p class="card-label">Business Simplicity</p>
-            <h3>No install required</h3>
-            <p>Open the app locally, keep edits in the browser, and start working immediately.</p>
+            <p class="card-label" id="feature-4-label">Business Simplicity</p>
+            <h3 id="feature-4-title">No install required</h3>
+            <p id="feature-4-text">Open the app locally, keep edits in the browser, and start working immediately.</p>
           </article>
         </div>
       </div>
@@ -137,29 +143,29 @@
     <section id="dashboard" class="workspace">
       <div class="container">
         <div class="section-intro">
-          <p class="section-kicker">Dashboard</p>
-          <h2>Operational overview for daily monitoring</h2>
+          <p class="section-kicker" id="dashboard-kicker">Dashboard</p>
+          <h2 id="dashboard-title">Operational overview for daily monitoring</h2>
         </div>
         <div class="stats-grid">
           <article class="stat-card accent-a">
-            <span>Total Products</span>
+            <span id="stat-products-label">Total Products</span>
             <strong id="stat-products">0</strong>
-            <small>All grill and cookware records</small>
+            <small id="stat-products-note">All grill and cookware records</small>
           </article>
           <article class="stat-card accent-b">
-            <span>Total Stock Units</span>
+            <span id="stat-stock-label">Total Stock Units</span>
             <strong id="stat-stock">0</strong>
-            <small>Combined quantity on hand</small>
+            <small id="stat-stock-note">Combined quantity on hand</small>
           </article>
           <article class="stat-card accent-c">
-            <span>Low Stock Items</span>
+            <span id="stat-low-label">Low Stock Items</span>
             <strong id="stat-low">0</strong>
-            <small>Needs closer attention</small>
+            <small id="stat-low-note">Needs closer attention</small>
           </article>
           <article class="stat-card accent-d">
-            <span>Inventory Value</span>
+            <span id="stat-value-label">Inventory Value</span>
             <strong id="stat-value">Rp0</strong>
-            <small>Based on current seeded price list</small>
+            <small id="stat-value-note">Based on current seeded price list</small>
           </article>
         </div>
 
@@ -167,8 +173,8 @@
           <section id="inventory" class="workspace-card inventory-card">
             <div class="card-head">
               <div>
-                <p class="section-kicker">Inventory Workspace</p>
-                <h2>Manage products, prices, and stock</h2>
+                <p class="section-kicker" id="inventory-kicker">Inventory Workspace</p>
+                <h2 id="inventory-title">Manage products, prices, and stock</h2>
               </div>
             </div>
 
@@ -180,7 +186,7 @@
               <input id="price" type="number" min="0" placeholder="Coating price" required>
               <input id="extra" type="text" placeholder="Extra service / notes">
               <input id="stock" type="number" min="0" placeholder="Stock" required>
-              <button type="submit" class="button primary">Save Product</button>
+              <button type="submit" class="button primary" id="product-save-button">Save Product</button>
             </form>
 
             <div class="inventory-tools">
@@ -200,13 +206,13 @@
               <table>
                 <thead>
                   <tr>
-                    <th>Product</th>
-                    <th>Category</th>
-                    <th>Size</th>
-                    <th>Price</th>
-                    <th>Extra Service</th>
-                    <th>Stock</th>
-                    <th>Actions</th>
+                    <th id="th-product">Product</th>
+                    <th id="th-category">Category</th>
+                    <th id="th-size">Size</th>
+                    <th id="th-price">Price</th>
+                    <th id="th-extra">Extra Service</th>
+                    <th id="th-stock">Stock</th>
+                    <th id="th-actions">Actions</th>
                   </tr>
                 </thead>
                 <tbody id="inventory-body"></tbody>
@@ -216,8 +222,8 @@
 
           <aside class="workspace-side">
             <section class="workspace-card">
-              <p class="section-kicker">Stock Movement</p>
-              <h2>Quick in/out adjustment</h2>
+              <p class="section-kicker" id="movement-kicker">Stock Movement</p>
+              <h2 id="movement-title">Quick in/out adjustment</h2>
               <form id="movement-form" class="movement-form">
                 <select id="movement-product" required></select>
                 <select id="movement-type" required>
@@ -226,14 +232,14 @@
                 </select>
                 <input id="movement-qty" type="number" min="1" value="1" required>
                 <input id="movement-note" type="text" placeholder="Note: customer order / new batch">
-                <button type="submit" class="button primary">Record Movement</button>
+                <button type="submit" class="button primary" id="movement-button">Record Movement</button>
               </form>
               <div id="movement-alert" class="alert" aria-live="polite"></div>
             </section>
 
             <section class="workspace-card">
-              <p class="section-kicker">Recent Activity</p>
-              <h2>Latest updates</h2>
+              <p class="section-kicker" id="activity-kicker">Recent Activity</p>
+              <h2 id="activity-title">Latest updates</h2>
               <div id="movement-log" class="log-list"></div>
             </section>
           </aside>
@@ -244,29 +250,29 @@
     <section class="value-section">
       <div class="container value-grid">
         <div class="section-intro">
-          <p class="section-kicker">Business Benefits</p>
-          <h2>Made for coating services, not generic retail.</h2>
-          <p>
+          <p class="section-kicker" id="benefits-kicker">Business Benefits</p>
+          <h2 id="benefits-title">Made for coating services, not generic retail.</h2>
+          <p id="benefits-text">
             Your source material is a service price list, so this version keeps the simplicity of service
             operations while still giving you the structure of inventory software.
           </p>
         </div>
         <div class="value-list">
           <article>
-            <strong>Clear categories</strong>
-            <p>Separate grill coating and cookware service items without losing pricing detail.</p>
+            <strong id="benefit-1-title">Clear categories</strong>
+            <p id="benefit-1-text">Separate grill coating and cookware service items without losing pricing detail.</p>
           </article>
           <article>
-            <strong>Faster admin replies</strong>
-            <p>Marketing text is inside the app, so staff can answer inquiries quickly.</p>
+            <strong id="benefit-2-title">Faster admin replies</strong>
+            <p id="benefit-2-text">Marketing text is inside the app, so staff can answer inquiries quickly.</p>
           </article>
           <article>
-            <strong>Low-stock visibility</strong>
-            <p>Identify popular or limited items before they affect orders.</p>
+            <strong id="benefit-3-title">Low-stock visibility</strong>
+            <p id="benefit-3-text">Identify popular or limited items before they affect orders.</p>
           </article>
           <article>
-            <strong>Simple future growth</strong>
-            <p>This base can be extended with customers, invoices, photos, and export features.</p>
+            <strong id="benefit-4-title">Simple future growth</strong>
+            <p id="benefit-4-text">This base can be extended with customers, invoices, photos, and export features.</p>
           </article>
         </div>
       </div>
@@ -275,55 +281,55 @@
     <section id="marketing" class="marketing-section">
       <div class="container">
         <div class="section-intro">
-          <p class="section-kicker">Marketing Toolkit</p>
-          <h2>Promotion content your admins can use right now</h2>
+          <p class="section-kicker" id="marketing-kicker">Marketing Toolkit</p>
+          <h2 id="marketing-title">Promotion content your admins can use right now</h2>
         </div>
 
         <div class="marketing-grid">
           <article class="marketing-card spotlight">
-            <p class="card-label">Main Promise</p>
-            <h3>Restore cookware and grills with a cleaner, food-grade finish.</h3>
-            <p>
+            <p class="card-label" id="spotlight-label">Main Promise</p>
+            <h3 id="spotlight-title">Restore cookware and grills with a cleaner, food-grade finish.</h3>
+            <p id="spotlight-text">
               Jasa Coating helps households, restaurants, and resellers refresh pans, grills,
               and stainless surfaces with neat recoating work and practical turnaround.
             </p>
           </article>
 
           <article class="marketing-card">
-            <p class="card-label">Instagram Caption</p>
+            <p class="card-label" id="caption-label">Instagram Caption</p>
             <p id="caption-copy" class="copy-block"></p>
-            <button class="button secondary" data-copy-target="caption-copy">Copy Caption</button>
+            <button class="button secondary" data-copy-target="caption-copy" id="caption-button">Copy Caption</button>
           </article>
 
           <article class="marketing-card">
-            <p class="card-label">WhatsApp Promo</p>
+            <p class="card-label" id="whatsapp-label">WhatsApp Promo</p>
             <p id="whatsapp-copy" class="copy-block"></p>
-            <button class="button secondary" data-copy-target="whatsapp-copy">Copy WhatsApp Text</button>
+            <button class="button secondary" data-copy-target="whatsapp-copy" id="whatsapp-button">Copy WhatsApp Text</button>
           </article>
 
           <article class="marketing-card">
-            <p class="card-label">Sales Points</p>
+            <p class="card-label" id="sales-points-label">Sales Points</p>
             <ul class="pitch-list" id="sales-points"></ul>
           </article>
         </div>
 
         <div class="price-columns">
           <article class="marketing-card">
-            <p class="card-label">Grill Coating Highlights</p>
+            <p class="card-label" id="grill-pricing-label">Grill Coating Highlights</p>
             <div id="grill-pricing" class="price-list"></div>
           </article>
           <article class="marketing-card">
-            <p class="card-label">Cookware Service Pricing</p>
+            <p class="card-label" id="cookware-pricing-label">Cookware Service Pricing</p>
             <div id="cookware-pricing" class="price-list"></div>
           </article>
         </div>
 
         <article class="marketing-card contact-card">
-          <p class="card-label">Contact</p>
-          <p>WhatsApp Admin 1: 0812-8282-8052 (Alam Sutera)</p>
-          <p>WhatsApp Admin 2: 0812-8000-275 (Muara Karang)</p>
-          <p>Instagram & Facebook: @jasacoating</p>
-          <p>Workdays: Monday to Friday. Saturday and Sunday closed.</p>
+          <p class="card-label" id="contact-label">Contact</p>
+          <p id="contact-1">WhatsApp Admin 1: 0812-8282-8052 (Alam Sutera)</p>
+          <p id="contact-2">WhatsApp Admin 2: 0812-8000-275 (Muara Karang)</p>
+          <p id="contact-3">Instagram & Facebook: @jasacoating</p>
+          <p id="contact-4">Workdays: Monday to Friday. Saturday and Sunday closed.</p>
         </article>
       </div>
     </section>

@@ -55,6 +55,39 @@ a {
   padding: 0.95rem 0;
 }
 
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.lang-button {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-weight: 700;
+  padding: 0.55rem 0.85rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.lang-button.is-active {
+  background: #111111;
+  color: #ffffff;
+}
+
 .brand {
   display: inline-flex;
   align-items: center;
@@ -593,6 +626,10 @@ th {
 @media (max-width: 860px) {
   .topbar-inner {
     flex-wrap: wrap;
+  }
+
+  .topbar-actions {
+    margin-left: auto;
   }
 
   .topnav {
